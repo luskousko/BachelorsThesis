@@ -1,0 +1,8 @@
+{
+  "mean_macro_f1_all": 0.5418,
+  "std_macro_f1_all": 0.0877,
+  "mean_macro_f1_valid": 0.5601,
+  "std_macro_f1_valid": 0.0838,
+  "n_folds_total": 21,
+  "n_valid_folds": 17
+}

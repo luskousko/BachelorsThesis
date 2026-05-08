@@ -1,0 +1,8 @@
+{
+  "aggregate_macro_f1": 0.5833,
+  "aggregate_balanced_acc": 0.5854,
+  "aggregate_accuracy": 0.591,
+  "mean_per_fold_macro_f1": 0.5001,
+  "std_per_fold_macro_f1": 0.213,
+  "n_folds_total": 21
+}

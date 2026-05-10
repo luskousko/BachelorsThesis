@@ -31,7 +31,7 @@ BachelorsThesis/
 │   ├── Labels/                   #PAAS cognitive load labels
 │   └── README_data.md            #instructions for downloading the CL-Drive dataset
 │
-├── figures/                      #output figures (SHAP plots, confusion matrices, training curves)
+├── figures/                      #output figures (SHAP plots, confusion matrices, training curves, mne visualisations...)
 ├── results/
 │   ├── cnn/                      #per-fold CNN+BiGRU models (.pt) and metrics
 │   └── xgb/                      #per-fold XGBoost models (.json) and metrics
